@@ -1,0 +1,94 @@
+{
+  "version": "1.1",
+  "description": "CTF 题型分类与 GitHub 检索词映射。本文件是检索脚本与技能工作流共用的唯一分类权威来源；terms 按检索优先级排列，均为简短英文词以适配 GitHub 仓库搜索语法。",
+  "search_hints": {
+    "skill_markers": ["SKILL.md", "claude skill", "agent skill", "agent-skills", "skills"],
+    "tool_markers": ["ctf", "toolkit", "solver", "exploit", "cheatsheet", "writeup"]
+  },
+  "categories": {
+    "web": {
+      "label": "Web / 应用程序安全",
+      "aliases": ["web", "网页", "网站", "应用程序安全", "应用安全", "模块二", "owasp", "sql注入", "sqli", "xss", "ssrf", "ssti", "反序列化", "jwt", "文件上传", "逻辑漏洞", "中间件漏洞"],
+      "terms": ["web security", "owasp", "sqli", "ctf web"],
+      "typical_tools": ["sqlmap", "Burp Suite", "ffuf", "ysoserial", "ghauri"]
+    },
+    "pwn": {
+      "label": "PWN / 二进制漏洞利用",
+      "aliases": ["pwn", "二进制", "栈溢出", "堆溢出", "格式化字符串", "rop", "ret2libc", "heap", "kernel pwn", "漏洞利用"],
+      "terms": ["pwn", "binary exploitation", "heap exploitation", "pwntools"],
+      "typical_tools": ["pwntools", "one_gadget", "ROPgadget", "gef", "pwndbg"]
+    },
+    "reverse": {
+      "label": "Reverse / 逆向工程",
+      "aliases": ["reverse", "逆向", "反汇编", "脱壳", "代码审计", "二进制逆向", "动调", "ida", "ghidra"],
+      "terms": ["reverse engineering", "ghidra", "ida", "decompiler"],
+      "typical_tools": ["IDA Pro", "Ghidra", "radare2", "x64dbg", "frida"]
+    },
+    "crypto": {
+      "label": "Crypto / 密码学",
+      "aliases": ["crypto", "密码", "密码学", "加密", "rsa", "aes", "des", "ecb", "cbc", "哈希", "hash", "格密码", "lattice", "椭圆曲线", "ecc", "数论", "伪随机", "prng", "流密码", "对称加密", "非对称加密"],
+      "terms": ["crypto", "rsa", "cryptanalysis", "encryption"],
+      "typical_tools": ["RsaCtfTool", "SageMath", "pycryptodome", "hashcat", "z3"]
+    },
+    "misc": {
+      "label": "Misc / 杂项",
+      "aliases": ["misc", "杂项", "签到", "编码", "解码", "base64", "二维码", "qrcode", "压缩包", "zip", "流量", "pcap", "音频", "图片", "svg", "pyc", "python 反编译"],
+      "terms": ["ctf misc", "pcap", "base64", "ctf tools"],
+      "typical_tools": ["CyberChef", "Wireshark", "binwalk", "zsteg", "tshark"]
+    },
+    "forensics": {
+      "label": "数字取证 / 内存取证",
+      "aliases": ["forensics", "取证", "数字取证", "内存取证", "磁盘取证", "电子取证", "镜像", "volatility", "内存分析", "日志分析", "注册表", "磁盘挂载", "文件恢复", "模块二取证"],
+      "terms": ["digital forensics", "volatility", "memory forensics", "disk forensics"],
+      "typical_tools": ["Volatility 3", "Autopsy", "FTK Imager", "The Sleuth Kit", "yara"]
+    },
+    "incident-response": {
+      "label": "应急响应 / 蓝队溯源",
+      "aliases": ["ir", "应急响应", "应急", "蓝队", "blue team", "溯源", "排查", "加固", "windows 加固", "linux 加固", "恶意进程", "后门排查", "攻击链", "模块二应急响应"],
+      "terms": ["incident response", "blue team", "threat hunting", "sysmon"],
+      "typical_tools": ["Velociraptor", "Sysmon", "Autoruns", "Process Monitor", "YARA"]
+    },
+    "stego": {
+      "label": "Stego / 隐写术",
+      "aliases": ["stego", "steganography", "隐写", "隐写术", "lsb", "图片隐写", "音频隐写", "盲水印", "水印"],
+      "terms": ["steganography", "steghide", "zsteg", "lsb"],
+      "typical_tools": ["zsteg", "Stegsolve", "steghide", "exiftool", "OutGuess"]
+    },
+    "mobile": {
+      "label": "Mobile / 移动端安全",
+      "aliases": ["mobile", "android", "ios", "apk", "移动端", "手机", "frida", "smali", "jadx"],
+      "terms": ["android security", "apk", "frida", "mobile security"],
+      "typical_tools": ["jadx", "Frida", "apktool", "MobSF", "Objection"]
+    },
+    "iot-ics": {
+      "label": "IoT / 工控安全",
+      "aliases": ["iot", "ics", "工控", "固件", "firmware", "路由器", "嵌入式", "scada", "plc", "modbus"],
+      "terms": ["firmware", "iot security", "ics security", "embedded"],
+      "typical_tools": ["binwalk", "firmware-mod-kit", "QEMU", "GHIDRA"]
+    },
+    "osint": {
+      "label": "OSINT / 开源情报",
+      "aliases": ["osint", "情报", "开源情报", "信息收集", "social engineering", "社工", "域名", "子域名"],
+      "terms": ["osint", "reconnaissance", "theharvester", "information gathering"],
+      "typical_tools": ["theHarvester", "Maltego", "SpiderFoot", "Amass", "Sherlock"]
+    },
+    "blockchain": {
+      "label": "Blockchain / 区块链",
+      "aliases": ["blockchain", "区块链", "智能合约", "ethereum", "solidity", "web3", "合约审计"],
+      "terms": ["smart contract", "solidity", "blockchain security", "ethereum"],
+      "typical_tools": ["Foundry", "Slither", "Mythril", "Etherscan"]
+    },
+    "hardware": {
+      "label": "Hardware / 硬件安全",
+      "aliases": ["hardware", "硬件", "电路", "逻辑分析仪", "串口", "uart", "i2c", "spi", "jtag", "sid", "side channel", "侧信道"],
+      "terms": ["hardware hacking", "side channel", "uart", "jtag"],
+      "typical_tools": ["Sigrok", "PulseView", "Logic", "ChipWhisperer"]
+    },
+    "general": {
+      "label": "通用 CTF 技能与工具集",
+      "aliases": ["ctf", "通用", "全方向", "all", "综合", "靶场", "题库", "writeup", "学习路线"],
+      "terms": ["ctf", "capture the flag", "cybersecurity", "pentest"],
+      "typical_tools": ["CTFd", "pwntools", "CyberChef", "Hashcat"]
+    }
+  }
+}
